@@ -17,8 +17,6 @@ This project analyses COVID-19 data to uncover trends in cases, recoveries, and 
 - Highlighted key patterns and insights from the dataset
 - Created intuitive charts and plots to explain changes over time
 
-## 📊 Key Insights
-- *(Add a couple of your main findings, like peak case dates, trends, etc.)*
 
 ## 📁 File Contents
 - `covid-19-project.ipynb` — main project notebook
